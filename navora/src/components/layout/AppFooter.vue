@@ -26,18 +26,18 @@ const annee = new Date().getFullYear()
 
       <div>
         <p class="mb-4 text-xs uppercase tracking-widest text-white">Chantier NAVORA</p>
-        <address class="not-italic leading-relaxed">
+        <div class="not-italic leading-relaxed">
           Quai des Constructeurs<br />
           La Rochelle, France<br />
           contact@navora.example
-        </address>
+        </div>
       </div>
     </div>
 
     <div class="border-t border-white/10">
       <div class="mx-auto flex max-w-7xl flex-col gap-2 px-6 py-6 text-xs md:flex-row md:justify-between">
-        <p>© {{ annee }} NAVORA — Marque fictive — projet pédagogique.</p>
-        <p>Crédits photo : visuels générés pour le projet NAVORA.</p>
+        <p>© {{ annee }} NAVORA - Tous droits réservés.</p>
+        <p>Crédits photo : visuels unique pour le projet NAVORA.</p>
       </div>
     </div>
   </footer>

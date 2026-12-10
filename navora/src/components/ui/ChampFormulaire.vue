@@ -17,20 +17,14 @@ defineProps<{
     <label :for="id" class="text-xs uppercase tracking-widest text-slate-deep">
       {{ label }}<span v-if="requis" class="text-gold-deep"> *</span>
     </label>
-    <textarea
-      v-if="multiligne"
-      :id="id"
-      v-model="modele"
+    <textarea v-if="multiligne" :id="id" v-model="modele"
       rows="5"
       class="border bg-white px-4 py-3 text-navy outline-none focus:border-gold-deep"
       :class="erreur ? 'border-red-700' : 'border-navy/20'"
       :aria-invalid="!!erreur"
       :aria-describedby="erreur ? `${id}-erreur` : undefined"
     />
-    <input
-      v-else
-      :id="id"
-      v-model="modele"
+    <input v-else :id="id" v-model="modele"
       :type="type ?? 'text'"
       class="border bg-white px-4 py-3 text-navy outline-none focus:border-gold-deep"
       :class="erreur ? 'border-red-700' : 'border-navy/20'"

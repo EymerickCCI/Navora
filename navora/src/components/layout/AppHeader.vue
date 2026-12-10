@@ -22,6 +22,7 @@ onMounted(() => {
 onUnmounted(() => window.removeEventListener('scroll', surDefilement))
 
 watch(() => route.fullPath, () => (menuOuvert.value = false))
+
 </script>
 
 <template>

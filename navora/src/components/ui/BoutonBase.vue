@@ -18,17 +18,13 @@ const classes = {
 </script>
 
 <template>
-  <RouterLink
-    v-if="to"
-    :to="to"
-    class="inline-flex items-center justify-center gap-2 border px-6 py-3 text-xs font-medium uppercase tracking-widest transition-colors"
+  <RouterLink v-if="to" :to="to" 
+    class="inline-flex items-center justify-center gap-2 border px-6 py-3 text-xs font-medium uppercase tracking-widest transition-colors" 
     :class="classes[variante]"
   >
     <slot />
   </RouterLink>
-  <button
-    v-else
-    :type="type"
+  <button v-else :type="type"
     class="inline-flex cursor-pointer items-center justify-center gap-2 border px-6 py-3 text-xs font-medium uppercase tracking-widest transition-colors disabled:cursor-not-allowed disabled:opacity-50"
     :class="classes[variante]"
   >
