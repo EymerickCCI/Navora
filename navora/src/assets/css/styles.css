@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0B1929;
+  --color-ocean: #152B40;
+  --color-gold: #C6A15B;
+  --color-gold-deep: #8A6A2E;
+  --color-ivory: #F5F3EE;
+  --color-slate: #8A929B;
+  --color-slate-deep: #5A6470;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body { @apply bg-navy text-white font-sans antialiased; }
+
+/* Focus visible sur tous les éléments interactifs (accessibilité) */
+:focus-visible { outline: 1px solid var(--color-gold); outline-offset: 3px; }

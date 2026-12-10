@@ -1,11 +1,25 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { watch, nextTick } from 'vue'
+import { useRoute } from 'vue-router'
+import AOS from 'aos'
+import AppHeader from '@/components/layout/AppHeader.vue'
+import AppFooter from '@/components/layout/AppFooter.vue'
+
+// Recalcule les animations AOS après chaque changement de page
+const route = useRoute()
+watch(
+  () => route.fullPath,
+  async () => {
+    await nextTick()
+    AOS.refreshHard()
+  },
+)
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <AppHeader />
+  <main id="contenu">
+    <RouterView />
+  </main>
+  <AppFooter />
 </template>
-
-<style scoped></style>
