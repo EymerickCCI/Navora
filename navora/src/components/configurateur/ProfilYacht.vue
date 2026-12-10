@@ -1,5 +1,4 @@
 <script setup lang="ts">
-// Profil de yacht dessiné en SVG : la coque prend la couleur choisie
 withDefaults(defineProps<{ couleur?: string; titre?: string }>(), {
   couleur: '#F2F0EA',
   titre: 'Profil du yacht',
@@ -14,14 +13,14 @@ withDefaults(defineProps<{ couleur?: string; titre?: string }>(), {
     <line x1="0" y1="162" x2="720" y2="162" stroke="currentColor" stroke-opacity="0.25" />
 
     <!-- Arceau et mât -->
-    <rect x="318" y="44" width="186" height="5" fill="#F5F3EE" />
+    <rect x="318" y="44" width="186" height="5" fill="#F5F3EE" stroke="#0B1929" stroke-opacity="0.3" stroke-width="0.75" />
     <line x1="410" y1="28" x2="410" y2="44" stroke="#0B1929" stroke-width="2" />
 
     <!-- Fly-bridge -->
-    <path d="M296 74 L328 56 L474 56 L506 72 Z" fill="#F5F3EE" />
+    <path d="M296 74 L328 56 L474 56 L506 72 Z" fill="#F5F3EE" stroke="#0B1929" stroke-opacity="0.3" stroke-width="0.75" />
 
     <!-- Superstructure + vitrages -->
-    <path d="M168 113 L250 74 L540 72 L612 96 Z" fill="#F5F3EE" />
+    <path d="M168 113 L250 74 L540 72 L612 96 Z" fill="#F5F3EE" stroke="#0B1929" stroke-opacity="0.3" stroke-width="0.75" />
     <path d="M262 84 L528 82 L570 94 L238 99 Z" fill="#0B1929" />
 
     <!-- Coque (couleur dynamique) -->

@@ -23,7 +23,6 @@ const etapes = [
 <template>
   <section class="bg-ivory text-navy" aria-labelledby="savoir-faire-titre">
     <div class="mx-auto grid max-w-[1440px] gap-10 px-6 py-18 lg:grid-cols-12 lg:gap-x-8 lg:gap-y-20 lg:px-20 lg:py-30">
-      <!-- Titre + introduction -->
       <div class="lg:col-span-5 lg:pt-8" data-aos="fade-up">
         <p class="text-xs font-medium uppercase tracking-[0.2em] text-gold-deep">
           Savoir-faire <span class="text-slate-deep">(04)</span>
@@ -37,7 +36,6 @@ const etapes = [
           <span class="hidden lg:inline">Entre les deux, une quarantaine de métiers travaillent sous le même toit.</span>
         </p>
 
-        <!-- Citation (desktop : dans la colonne de gauche) -->
         <figure class="mt-14 hidden lg:block">
           <blockquote class="font-serif text-[28px] italic leading-snug">
             <span class="text-gold-deep">«</span> On ne finit pas un yacht, on le règle jusqu'à ce qu'il se taise.
@@ -48,7 +46,6 @@ const etapes = [
         <LienTexte to="/technologies" clair class="mt-12 max-lg:hidden">Visiter le chantier</LienTexte>
       </div>
 
-      <!-- Composition de deux photos -->
       <div
         class="relative -mr-6 aspect-[366/420] lg:col-span-6 lg:col-start-7 lg:mr-0 lg:aspect-[624/700]"
         data-aos="fade-up"
@@ -71,13 +68,11 @@ const etapes = [
         </p>
       </div>
 
-      <!-- Citation (mobile : sous les photos) -->
       <blockquote class="font-serif text-2xl italic leading-snug lg:hidden">
         <span class="text-gold-deep">«</span> On ne finit pas un yacht, on le règle jusqu'à ce qu'il se taise.
         <span class="text-gold-deep">»</span>
       </blockquote>
 
-      <!-- Trois étapes -->
       <ol class="grid border-b border-navy lg:col-span-12 lg:grid-cols-3 lg:gap-8 lg:border-b-0">
         <li
           v-for="(etape, index) in etapes"

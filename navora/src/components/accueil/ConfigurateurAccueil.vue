@@ -31,7 +31,6 @@ const etapes = ['Modèle', 'Couleur', 'Motorisation', 'Intérieur', 'Équipement
           Essayez une teinte de coque :
         </p>
 
-        <!-- Pastilles de teinte -->
         <div class="mt-8 flex gap-3" role="radiogroup" aria-label="Teinte de coque">
           <button
             v-for="teinte in couleurs"
@@ -60,7 +59,6 @@ const etapes = ['Modèle', 'Couleur', 'Motorisation', 'Intérieur', 'Équipement
         </div>
       </div>
 
-      <!-- Profil SVG + cote -->
       <div class="lg:col-span-7 lg:-mr-20" data-aos="fade-up">
         <ProfilYacht :couleur="couleur.hex" :titre="`${yacht.name}, coque ${couleur.label}`" class="text-white" />
         <div class="mt-4 flex items-center gap-3 text-[10px] uppercase tracking-[0.2em] text-slate lg:mr-20" aria-hidden="true">

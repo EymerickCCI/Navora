@@ -23,13 +23,14 @@ const router = createRouter({
   // Retour en haut à chaque navigation, ou position sauvegardée / ancre
   scrollBehavior(to, _from, saved) {
     if (saved) return saved
-    if (to.hash) return { el: to.hash, behavior: 'smooth' }
+    // top: 80 = hauteur du header fixe
+    if (to.hash) return { el: to.hash, top: 80, behavior: 'smooth' }
     return { top: 0 }
   },
 })
 
 router.afterEach((to) => {
-  document.title = to.meta.title ? `${to.meta.title} — NAVORA` : 'NAVORA'
+  document.title = to.meta.title ? `${to.meta.title} - NAVORA` : 'NAVORA'
 })
 
 export default router

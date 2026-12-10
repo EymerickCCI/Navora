@@ -2,7 +2,6 @@
 import type { Yacht } from '@/interfaces'
 import { yachts } from '@/data/yacht'
 
-// Le modèle qui détient le record pour une caractéristique donnée
 function record(cle: 'length' | 'maxSpeed' | 'range'): Yacht {
   return yachts.reduce((meilleur, yacht) => (yacht[cle] > meilleur[cle] ? yacht : meilleur))
 }
@@ -33,7 +32,7 @@ const chiffres = [
     unite: 'milles',
     uniteCourte: 'mn',
     label: 'Autonomie',
-    detail: `À 22 nœuds de croisière, ${plusEndurant.name}.`,
+    detail: `À ${plusEndurant.cruiseSpeed} nœuds de croisière, ${plusEndurant.name}.`,
     modele: plusEndurant.name,
   },
 ]

@@ -5,7 +5,6 @@ import BoutonBase from '@/components/ui/BoutonBase.vue'
 import { yachts } from '@/data/yacht'
 import { formatPrix } from '@/utils/format'
 
-// Le NAVORA 55 est affiché par défaut, comme sur la maquette
 const indexActif = ref(1)
 const yacht = computed(() => yachts[indexActif.value]!)
 const numero = computed(() => yacht.value.name.replace('NAVORA ', ''))
@@ -29,7 +28,6 @@ function suivant() {
 
 <template>
   <section class="relative overflow-hidden bg-navy text-white" aria-labelledby="gamme-titre">
-    <!-- Photo de fond (desktop) -->
     <div class="absolute inset-0 hidden lg:block" aria-hidden="true">
       <Transition
         enter-active-class="transition-opacity duration-700"
@@ -52,7 +50,6 @@ function suivant() {
     </div>
 
     <div class="relative mx-auto flex max-w-[1440px] flex-col px-6 py-18 lg:min-h-[1240px] lg:px-20 lg:py-30">
-      <!-- En-tête + onglets des modèles -->
       <div class="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
         <div>
           <p class="text-xs font-medium uppercase tracking-[0.2em] text-gold">
@@ -80,7 +77,6 @@ function suivant() {
         </div>
       </div>
 
-      <!-- Photo (mobile) -->
       <div class="relative -mx-6 mt-10 aspect-[390/440] lg:hidden" aria-hidden="true">
         <img :src="yacht.image" alt="" class="h-full w-full object-cover object-right" loading="lazy" />
         <div class="absolute inset-x-0 top-0 h-1/4 bg-linear-to-b from-navy to-transparent"></div>
@@ -88,10 +84,8 @@ function suivant() {
         <span class="chiffre-filigrane absolute bottom-0 left-6 text-[120px]">{{ numero }}</span>
       </div>
 
-      <!-- Grand numéro en filigrane (desktop) -->
       <span class="chiffre-filigrane absolute top-[38%] right-16 hidden text-[320px] lg:block" aria-hidden="true">{{ numero }}</span>
 
-      <!-- Fiche du modèle actif -->
       <div class="mt-8 flex flex-col gap-10 lg:mt-auto lg:flex-row lg:items-end lg:justify-between" aria-live="polite">
         <div class="lg:max-w-[460px]">
           <p class="text-xs font-medium uppercase tracking-[0.2em] text-gold">{{ position }} · {{ yacht.category }}</p>
@@ -118,7 +112,6 @@ function suivant() {
           </div>
         </div>
 
-        <!-- Navigation précédent / suivant -->
         <div class="flex items-center justify-between gap-6 lg:justify-end">
           <p class="text-sm text-white/85">{{ position }} / {{ total }}</p>
           <div class="flex gap-2">
